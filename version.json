@@ -1,5 +1,5 @@
 {
-  "versionCode": 30,
-  "versionName": "2.1.4",
-  "changelog": "<p>El reproductor cambia antes de servidor cuando el video no arranca. «Saltar OP/ED» queda sobre la barra.</p><p>Se corrigieron los anuncios al renovar la licencia Premium. Puedes conservar tu sesión al activar VIP y guardar hasta 120 episodios.</p><p>Se corrigió Inicio para que un solo refresco cargue todos los episodios recientes pendientes. «Viendo» se actualiza al instante.</p><p>La búsqueda admite títulos alternativos y consultas sin tildes. La app recupera las descargas interrumpidas al volver a abrirla.</p><p>En móvil, controles más compactos en horizontal. En TV, portadas rediseñadas en Buscar, Explorar, Calendario y listas, y Atrás oculta los controles del reproductor.</p><p>Tema navideño, marco automático con «Sin marco» y 100 marcos Premium descargables.</p><p>El 25 de diciembre hay 16 horas sin anuncios, de 6:00 a. m. a 10:00 p. m., hora de Colombia.</p>"
+  "versionCode": 31,
+  "versionName": "2.1.5",
+  "changelog": "<p>Mi actividad reúne tus horas de reproducción, rachas, logros y rangos con el progreso de tu cuenta.</p><p>Puedes desbloquear episodios con puntos. Al terminar una temporada, puedes seguir con la siguiente si está disponible.</p><p>Mejoramos la reproducción en Delta, la recuperación al cambiar de red y la reanudación al usar Cast.</p><p>Personaliza tu perfil con avatares animados. Inicio y Perfil comparten tu fondo y otras pantallas adoptan colores a juego.</p>"
 }
